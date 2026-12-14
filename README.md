@@ -2,8 +2,8 @@
 
 **A calmer way to check the sky.** A premium, responsive weather app with a forest-green and cream palette, live Open-Meteo data, and a few quiet details that make checking the forecast feel less like a chore.
 
-**Live site:** https://vyesaint.github.io/weatherly/  
-**Source:** https://github.com/vyesaint/weatherly
+**Live site:** https://vysesaint.github.io/weatherly/  
+**Source:** https://github.com/vysesaint/weatherly
 
 ![Weatherly](public/favicon.svg)
 
